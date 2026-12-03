@@ -1,0 +1,100 @@
+[project]
+site_name = "PaiRemote"
+site_url = "https://aicon.github.io/pairemote-docs/"
+site_description = "Handbook for PaiRemote Server and the PaiRemote Flutter app."
+site_author = "aicon"
+repo_name = "aicon/pairemote-docs"
+repo_url = "https://github.com/aicon/pairemote-docs"
+copyright = "Copyright &copy; 2026 aicon"
+edit_uri = "edit/main/docs/"
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "English" = [
+    { "Start" = "index.md" },
+    { "Architecture" = "architecture.md" },
+    { "Install" = "install.md" },
+    { "Partitions and modes" = "modes.md" },
+    { "Authentication" = "auth.md" },
+    { "Presence" = "presence.md" },
+    { "Timer" = "schedules.md" },
+    { "Priority" = "priority.md" },
+    { "Push and the log" = "push.md" },
+    { "Web admin" = "admin.md" },
+    { "HTTP and WebSocket" = "api.md" },
+    { "Flutter app" = "mobile.md" },
+    { "Operations" = "operations.md" },
+  ] },
+  { "Magyar" = [
+    { "Kezdés" = "hu/index.md" },
+    { "Architektúra" = "hu/architecture.md" },
+    { "Telepítés" = "hu/install.md" },
+    { "Partíciók és módok" = "hu/modes.md" },
+    { "Hitelesítés" = "hu/auth.md" },
+    { "Jelenlét" = "hu/presence.md" },
+    { "Időzítő" = "hu/schedules.md" },
+    { "Prioritás" = "hu/priority.md" },
+    { "Push és napló" = "hu/push.md" },
+    { "Webes admin" = "hu/admin.md" },
+    { "HTTP és WebSocket" = "hu/api.md" },
+    { "Flutter alkalmazás" = "hu/mobile.md" },
+    { "Üzemeltetés" = "hu/operations.md" },
+  ] },
+]
+
+[project.theme]
+variant = "modern"
+language = "en"
+logo = "assets/logo.png"
+favicon = "assets/logo.png"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.suggest",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "indigo"
+accent = "indigo"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+primary = "indigo"
+accent = "indigo"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+primary = "indigo"
+accent = "indigo"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/aicon/pairemote-docs"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.toc]
+permalink = true
+
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+line_spans = "__span"
+pygments_lang_class = true
+
+[project.markdown_extensions.pymdownx.superfences]
