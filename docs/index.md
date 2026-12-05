@@ -29,4 +29,4 @@ This book describes the server source in [aicon/PaiRemote_Server](https://github
 | Android app | [aicon/PaiRemote_Mobile](https://github.com/aicon/PaiRemote_Mobile) |
 | This handbook | [aicon/pairemote-docs](https://github.com/aicon/pairemote-docs) |
 
-The stable server image is `ghcr.io/aicon/pairemote_server:1.0.6` (also `:latest`), from the `main` branch. The moving image is `ghcr.io/aicon/pairemote_server:dev`. The app package name is `com.aicon.pairemote`. The stable phone release is 1.0.10 (10019). The default API base compiled into `lib/config/app_config.dart` is `https://pairemote.776515.xyz`.
+The stable server image is `ghcr.io/aicon/pairemote_server:1.0.8` (also `:latest`), from the `main` branch. The moving image is `ghcr.io/aicon/pairemote_server:dev`. The app package name is `com.aicon.pairemote`. The stable phone release is 1.1.1 (10023). The default API base compiled into `lib/config/app_config.dart` is `https://pairemote.776515.xyz`.

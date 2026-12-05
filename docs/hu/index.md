@@ -29,4 +29,4 @@ Ez a könyv az [aicon/PaiRemote_Server](https://github.com/aicon/PaiRemote_Serve
 | Android-alkalmazás | [aicon/PaiRemote_Mobile](https://github.com/aicon/PaiRemote_Mobile) |
 | Ez a kézikönyv | [aicon/pairemote-docs](https://github.com/aicon/pairemote-docs) |
 
-A stabil szerverkép a `ghcr.io/aicon/pairemote_server:1.0.6` (és a `:latest`), a `main` ágról. A mozgó kép a `ghcr.io/aicon/pairemote_server:dev`. Az alkalmazás csomagneve `com.aicon.pairemote`. A stabil telefonkiadás az 1.0.10 (10019). A `lib/config/app_config.dart` alapértelmezett API-címe `https://pairemote.776515.xyz`.
+A stabil szerverkép a `ghcr.io/aicon/pairemote_server:1.0.8` (és a `:latest`), a `main` ágról. A mozgó kép a `ghcr.io/aicon/pairemote_server:dev`. Az alkalmazás csomagneve `com.aicon.pairemote`. A stabil telefonkiadás az 1.1.1 (10023). A `lib/config/app_config.dart` alapértelmezett API-címe `https://pairemote.776515.xyz`.
